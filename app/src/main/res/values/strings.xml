@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">视频转 MP3</string>
+
+    <string name="badge_local">● 本地处理 · 不上传</string>
+    <string name="headline">视频转 MP3</string>
+    <string name="subtitle">把视频里的声音留下来。\n在本机提取音轨，直接生成 MP3。</string>
+
+    <string name="select_video">选择视频</string>
+    <string name="select_video_hint">从相册或文件中选择 · MP4 / MOV / MKV</string>
+    <string name="reading_video">正在读取视频…</string>
+    <string name="reading_video_hint">正在获取时长和画面信息</string>
+    <string name="meta_selected">已选择视频</string>
+    <string name="change_video">更换</string>
+
+    <string name="output_quality">输出音质</string>
+    <string name="output_format">MP3 · 44.1 kHz</string>
+    <string name="bitrate_128">128 kbps</string>
+    <string name="bitrate_192">192 kbps</string>
+    <string name="bitrate_320">320 kbps</string>
+    <string name="bitrate_128_hint">体积更小，适合播客、语音和长视频</string>
+    <string name="bitrate_192_hint">均衡之选，适合大多数视频</string>
+    <string name="bitrate_320_hint">接近原声，文件体积更大</string>
+    <string name="estimated_size">预计文件大小约 %1$s</string>
+    <string name="estimated_size_unknown">选择视频后显示预计大小</string>
+
+    <string name="convert">转换为 MP3</string>
+    <string name="privacy_note">视频不会上传。转换全程在设备本地完成。</string>
+    <string name="privacy_footer">本地处理 · 无需联网 · 无广告</string>
+
+    <string name="meta_duration">时长 %1$s</string>
+    <string name="meta_resolution">%1$d × %2$d</string>
+    <string name="meta_separator"> · </string>
+    <string name="no_audio_track">未检测到音轨，换一个视频试试</string>
+    <string name="file_read_error">无法读取这个视频，请重新选择</string>
+
+    <string name="progress_preparing">正在准备视频…</string>
+    <string name="progress_converting">正在提取音轨并编码 MP3…</string>
+    <string name="progress_saving">正在保存到音乐库…</string>
+    <string name="progress_detail">转换在后台继续运行，完成后会出现在最近转换中</string>
+    <string name="progress_percent">%1$d%%</string>
+    <string name="progress_percent_zero">0%</string>
+    <string name="progress_cancelling">正在取消…</string>
+    <string name="cancel">取消</string>
+    <string name="cancelled">已取消转换</string>
+
+    <string name="history_title">最近转换</string>
+    <string name="history_empty_title">还没有 MP3</string>
+    <string name="history_empty_desc">转换完成的文件会出现在这里，同时保存到系统的音乐库。</string>
+    <string name="history_meta">%1$d kbps · %2$s · %3$s</string>
+
+    <string name="share">分享</string>
+    <string name="rename">重命名</string>
+    <string name="rename_title">重命名 MP3</string>
+    <string name="rename_hint">新的文件名</string>
+    <string name="rename_helper">扩展名 .mp3 会自动保留</string>
+    <string name="rename_confirm">保存</string>
+    <string name="rename_empty">请输入文件名</string>
+    <string name="rename_invalid">文件名不能包含 / \\ : * ? &quot; &lt; &gt; |，也不能以 . 开头</string>
+    <string name="rename_too_long">文件名最多 60 个字符</string>
+    <string name="rename_taken">已有同名文件，请换一个名字</string>
+    <string name="rename_failed">重命名失败，请稍后再试</string>
+    <string name="rename_file_missing">文件已不存在，可能被其他应用删除</string>
+    <string name="renamed">已重命名为「%1$s」</string>
+    <string name="delete">删除</string>
+    <string name="delete_title">删除这个 MP3？</string>
+    <string name="delete_message">文件会从设备中移除，此操作无法撤销。</string>
+    <string name="delete_confirm">删除</string>
+    <string name="deleted">已删除</string>
+
+    <string name="saved_snackbar">已保存到「音乐 / SwitchMp3」</string>
+    <string name="open">打开</string>
+    <string name="retry">重试</string>
+    <string name="error_generic">转换没有完成，请换一个视频或稍后再试。</string>
+    <string name="error_no_audio">这个视频没有可提取的音轨。</string>
+    <string name="error_storage">设备存储空间不足，请清理后再试。</string>
+    <string name="error_share_failed">分享失败，请稍后再试。</string>
+    <string name="error_conversion_running">已有一个转换正在进行</string>
+
+    <string name="notification_channel_name">视频转换</string>
+    <string name="notification_channel_desc">显示 MP3 转换进度</string>
+    <string name="notification_done_title">转换完成</string>
+    <string name="notification_done_text">%1$s 已保存到音乐库</string>
+    <string name="notification_failed">转换失败</string>
+    <string name="notification_cancel">取消</string>
+    <string name="notification_cancelling">正在取消转换…</string>
+
+    <string name="notifications_off">未开启通知，转换仍会继续</string>
+
+    <string name="content_desc_app_icon">视频转 MP3 图标</string>
+    <string name="content_desc_play">播放 %1$s</string>
+    <string name="content_desc_rename">重命名 %1$s</string>
+    <string name="content_desc_share">分享 %1$s</string>
+    <string name="content_desc_delete">删除 %1$s</string>
+    <string name="content_desc_selected_video">已选择的视频缩略图</string>
+
+    <string name="type_mp3">audio/mpeg</string>
+    <string name="share_chooser">分享 MP3</string>
+
+    <string name="player_top_title">正在播放</string>
+    <string name="player_badge">应用内在线播放</string>
+    <string name="player_meta">MP3 · %1$d kbps · %2$s</string>
+    <string name="player_saved">保存在 音乐 / SwitchMp3</string>
+    <string name="player_play">播放</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_share">分享</string>
+    <string name="player_rewind">后退 10 秒</string>
+    <string name="player_forward">前进 10 秒</string>
+    <string name="player_error">无法播放这个文件，文件可能已被移动或删除</string>
+    <string name="player_missing">文件记录不存在</string>
+    <string name="player_seek">播放进度</string>
+    <string name="player_share_failed">分享失败，请稍后再试</string>
+    <string name="player_time_zero">00:00</string>
+    <string name="player_skip_back">-10s</string>
+    <string name="player_skip_forward">+10s</string>
+
+    <string name="files_title">已转换文件</string>
+    <string name="files_count">共 %1$d 个文件</string>
+    <string name="files_subtitle">保存在 音乐 / SwitchMp3</string>
+    <string name="files_empty_title">还没有文件</string>
+    <string name="files_empty_desc">转换完成的 MP3 会出现在这里，可重命名、分享或删除。</string>
+    <string name="manage_files">文件管理</string>
+    <string name="history_subtitle">最近文件 · 音乐 / SwitchMp3</string>
+    <string name="content_desc_back">返回</string>
+</resources>
